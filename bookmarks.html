@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmarks</title>
+  <link rel="stylesheet" href="bookmarks.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="title">Bookmarks</h1>
+    <p class="subtitle">Tab Group Bookmarks — click a marked bookmark to open it in a new tab group.</p>
+  </header>
+
+  <main class="main">
+    <nav class="tree" role="navigation" aria-label="Bookmarks">
+      <ul id="bookmark-tree" class="tree-list"></ul>
+    </nav>
+  </main>
+
+  <aside id="edit-panel" class="edit-panel hidden" role="dialog" aria-label="Edit bookmark" aria-modal="true">
+    <div class="edit-panel-inner">
+      <h2 id="edit-title" class="edit-heading">Edit bookmark</h2>
+      <div class="edit-field">
+        <label class="edit-label" for="edit-name">Name</label>
+        <input type="text" id="edit-name" class="edit-input" aria-describedby="edit-name-desc">
+        <span id="edit-name-desc" class="visually-hidden">Bookmark display name</span>
+      </div>
+      <div class="edit-field">
+        <label class="edit-label" for="edit-url">URL</label>
+        <input type="url" id="edit-url" class="edit-input" aria-describedby="edit-url-desc">
+        <span id="edit-url-desc" class="visually-hidden">Bookmark URL</span>
+      </div>
+      <div class="edit-field edit-field-checkbox">
+        <input type="checkbox" id="edit-open-in-group" class="edit-checkbox" aria-describedby="edit-open-in-group-desc">
+        <label class="edit-label-inline" for="edit-open-in-group" id="edit-open-in-group-desc">Open in new tab group</label>
+      </div>
+      <div class="edit-actions">
+        <button type="button" id="edit-save" class="btn btn-primary">Save</button>
+        <button type="button" id="edit-cancel" class="btn btn-secondary">Cancel</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="bookmarks.js"></script>
+</body>
+</html>

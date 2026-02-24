@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Group Bookmarks",
+  "version": "1.0.0",
+  "description": "Open designated bookmarks in a new tab group. Mark bookmarks to open in a group and see indicators in the bookmarks manager.",
+  "permissions": [
+    "bookmarks",
+    "tabs",
+    "tabGroups",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "chrome_url_overrides": {
+    "bookmarks": "bookmarks.html"
+  }
+}
